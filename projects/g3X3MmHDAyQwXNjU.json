@@ -1,0 +1,3688 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "aa000001-0000-0000-0000-000000000001",
+        "text": {
+          "ops": [
+            {
+              "insert": "Kairos Tier List Compilation"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "bb000001-0000-0000-0000-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Barley",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@bestv": "v24 (S)",
+              "@worstv": "v32/v31 (C)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "B"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000002-0000-0000-0000-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Bo",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v14/v13 (S)",
+              "@worstv": "v26/v23 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "B"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000003-0000-0000-0000-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Brock",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@bestv": "v24/v8 (S)",
+              "@worstv": "v29 (C)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "A"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000004-0000-0000-0000-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Bull",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@bestv": "v10/v9 (A)",
+              "@worstv": "v34 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "D"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000005-0000-0000-0000-000000000005",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Colt",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@bestv": "v22 (S)",
+              "@worstv": "v34/v33/v30/v29 (D)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "D"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000006-0000-0000-0000-000000000006",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Crow",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@bestv": "v34/v33/v32/v31/v27/v26 (S)",
+              "@worstv": "v24/v23 (B)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "A"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000007-0000-0000-0000-000000000007",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Darryl",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v25 (S)",
+              "@worstv": "v9 (Best: S)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "C"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000008-0000-0000-0000-000000000008",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Dynamike",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@bestv": "v8 (A)",
+              "@worstv": "v30/v29/v28 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "F"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000009-0000-0000-0000-000000000009",
+            "text": {
+              "ops": [
+                {
+                  "insert": "El Primo",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@bestv": "v8/v9 (A)",
+              "@worstv": "v25/v23 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "D"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000010-0000-0000-0000-000000000010",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Frank",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v25 (A)",
+              "@worstv": "v34/v33/v24 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "C"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000011-0000-0000-0000-000000000011",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Jessie",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@bestv": "v23 (A)",
+              "@worstv": "v32/v31/v30 (D)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "D"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000012-0000-0000-0000-000000000012",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Leon",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v8 (Best)",
+              "@worstv": "v23 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "B"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000013-0000-0000-0000-000000000013",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Mortis",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@bestv": "v9 (S)",
+              "@worstv": "v34/v33/v32 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "D"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000014-0000-0000-0000-000000000014",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Nita",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v22 (S)",
+              "@worstv": "v28/v27 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "A"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000015-0000-0000-0000-000000000015",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Pam",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v22/v21/v20/v19 (S)",
+              "@worstv": "v8/v9/v10 (S→Best)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "B"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000016-0000-0000-0000-000000000016",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Penny",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@bestv": "v33/v32 (S)",
+              "@worstv": "v27/v26/v25 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "A"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000017-0000-0000-0000-000000000017",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Piper",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v24/v22 (S)",
+              "@worstv": "v10 (Worst)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "A"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000018-0000-0000-0000-000000000018",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Poco",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@bestv": "v32/v30/v29/v23/v9 (S)",
+              "@worstv": "v28/v27 (C)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "S"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000019-0000-0000-0000-000000000019",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Rico",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v24/v10/v9 (S)",
+              "@worstv": "v8 (Worst)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "B"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000020-0000-0000-0000-000000000020",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Shelly",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@bestv": "v34/v33 (S)",
+              "@worstv": "v32 to v27 (F) — 12x worst",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "F"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000021-0000-0000-0000-000000000021",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Spike",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@bestv": "v26/v25/v24/v22/v21 (S)",
+              "@worstv": "v34/v33 (B)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "A"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bb000022-0000-0000-0000-000000000022",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Tara",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@bestv": "v20 (S)",
+              "@worstv": "v12 (Worst)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "B"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000001-0000-0000-0000-000000000001",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Gene",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@bestv": "v32/v31/v21→v14 (S)",
+              "@worstv": "v10 (A→first)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "A"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000002-0000-0000-0000-000000000002",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Carl",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@bestv": "v29/v28 (S)",
+              "@worstv": "v27 (C) — 4x best brawler",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "A"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000003-0000-0000-0000-000000000003",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Rosa",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@bestv": "v25 (S) — Best v16",
+              "@worstv": "v34/v33/v32/v30/v29 (C)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "C"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000004-0000-0000-0000-000000000004",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Bibi",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v14 (S) — Best brawler 1x",
+              "@worstv": "v34 (D)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "C"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000005-0000-0000-0000-000000000005",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Tick",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v15 (S)",
+              "@worstv": "v21 (B→first)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "B"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000006-0000-0000-0000-000000000006",
+            "text": {
+              "ops": [
+                {
+                  "insert": "8-Bit",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@bestv": "v22 (S)",
+              "@worstv": "v34/v33/v30/v29/v28/v25 (C)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "C"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000007-0000-0000-0000-000000000007",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sandy",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v24/v23 (S) — Best v15",
+              "@worstv": "v31 (C)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "B"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000008-0000-0000-0000-000000000008",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Emz",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@bestv": "v19/v18 (S)",
+              "@worstv": "v23 (C)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "B"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000009-0000-0000-0000-000000000009",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Bea",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@bestv": "v32/v31/v30/v29 (S) — Best v32",
+              "@worstv": "v24/v23 (C)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "S"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000010-0000-0000-0000-000000000010",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Max",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "S"
+              },
+              "@bestv": "v33/v32/v30/v29 (S)",
+              "@worstv": "v34 (B)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "S"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000011-0000-0000-0000-000000000011",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Mr. P",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "A"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "B"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@bestv": "v22/v21 (S) — Best 3x",
+              "@worstv": "v30/v25 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "F"
+              }
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "bc000012-0000-0000-0000-000000000012",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Jacky",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@tier31": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier32": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier33": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier34": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@tier25": {
+                "type": "Select",
+                "optionId": "C"
+              },
+              "@tier26": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier27": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier28": {
+                "type": "Select",
+                "optionId": "F"
+              },
+              "@tier29": {
+                "type": "Select",
+                "optionId": "D"
+              },
+              "@bestv": "v22/v21 (S) — Best v19",
+              "@worstv": "v31/v30/v28/v27/v26 (F)",
+              "@tier30": {
+                "type": "Select",
+                "optionId": "F"
+              }
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@tier34": {
+            "id": "/attributes/@tier34",
+            "fieldPath": "/attributes/@tier34",
+            "rank": "z"
+          },
+          "/attributes/@tier33": {
+            "id": "/attributes/@tier33",
+            "fieldPath": "/attributes/@tier33",
+            "rank": "zV"
+          },
+          "/attributes/@tier32": {
+            "id": "/attributes/@tier32",
+            "fieldPath": "/attributes/@tier32",
+            "rank": "zk"
+          },
+          "/attributes/@tier31": {
+            "id": "/attributes/@tier31",
+            "fieldPath": "/attributes/@tier31",
+            "rank": "zs"
+          },
+          "/attributes/@tier30": {
+            "id": "/attributes/@tier30",
+            "fieldPath": "/attributes/@tier30",
+            "rank": "zw"
+          },
+          "/attributes/@tier29": {
+            "id": "/attributes/@tier29",
+            "fieldPath": "/attributes/@tier29",
+            "rank": "zy"
+          },
+          "/attributes/@tier28": {
+            "id": "/attributes/@tier28",
+            "fieldPath": "/attributes/@tier28",
+            "rank": "zz"
+          },
+          "/attributes/@tier27": {
+            "id": "/attributes/@tier27",
+            "fieldPath": "/attributes/@tier27",
+            "rank": "zzV"
+          },
+          "/attributes/@tier26": {
+            "id": "/attributes/@tier26",
+            "fieldPath": "/attributes/@tier26",
+            "rank": "zzk"
+          },
+          "/attributes/@tier25": {
+            "id": "/attributes/@tier25",
+            "fieldPath": "/attributes/@tier25",
+            "rank": "zzs"
+          },
+          "/attributes/@bestv": {
+            "id": "/attributes/@bestv",
+            "fieldPath": "/attributes/@bestv",
+            "rank": "zzw"
+          },
+          "/attributes/@worstv": {
+            "id": "/attributes/@worstv",
+            "fieldPath": "/attributes/@worstv",
+            "rank": "zzy"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@tier34": {
+            "id": "/attributes/@tier34",
+            "fieldPath": "/attributes/@tier34",
+            "rank": "z"
+          },
+          "/attributes/@tier33": {
+            "id": "/attributes/@tier33",
+            "fieldPath": "/attributes/@tier33",
+            "rank": "zV"
+          },
+          "/attributes/@tier32": {
+            "id": "/attributes/@tier32",
+            "fieldPath": "/attributes/@tier32",
+            "rank": "zk"
+          },
+          "/attributes/@tier31": {
+            "id": "/attributes/@tier31",
+            "fieldPath": "/attributes/@tier31",
+            "rank": "zs"
+          },
+          "/attributes/@tier30": {
+            "id": "/attributes/@tier30",
+            "fieldPath": "/attributes/@tier30",
+            "rank": "zw"
+          },
+          "/attributes/@tier29": {
+            "id": "/attributes/@tier29",
+            "fieldPath": "/attributes/@tier29",
+            "rank": "zy"
+          },
+          "/attributes/@tier28": {
+            "id": "/attributes/@tier28",
+            "fieldPath": "/attributes/@tier28",
+            "rank": "zz"
+          },
+          "/attributes/@tier27": {
+            "id": "/attributes/@tier27",
+            "fieldPath": "/attributes/@tier27",
+            "rank": "zzV"
+          },
+          "/attributes/@tier26": {
+            "id": "/attributes/@tier26",
+            "fieldPath": "/attributes/@tier26",
+            "rank": "zzk"
+          },
+          "/attributes/@tier25": {
+            "id": "/attributes/@tier25",
+            "fieldPath": "/attributes/@tier25",
+            "rank": "zzs"
+          },
+          "/attributes/@bestv": {
+            "id": "/attributes/@bestv",
+            "fieldPath": "/attributes/@bestv",
+            "rank": "zzw"
+          },
+          "/attributes/@worstv": {
+            "id": "/attributes/@worstv",
+            "fieldPath": "/attributes/@worstv",
+            "rank": "zzy"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@tier34": {
+            "id": "/attributes/@tier34",
+            "fieldPath": "/attributes/@tier34",
+            "rank": "z"
+          },
+          "/attributes/@tier33": {
+            "id": "/attributes/@tier33",
+            "fieldPath": "/attributes/@tier33",
+            "rank": "zV"
+          },
+          "/attributes/@tier32": {
+            "id": "/attributes/@tier32",
+            "fieldPath": "/attributes/@tier32",
+            "rank": "zk"
+          },
+          "/attributes/@tier31": {
+            "id": "/attributes/@tier31",
+            "fieldPath": "/attributes/@tier31",
+            "rank": "zs"
+          },
+          "/attributes/@tier30": {
+            "id": "/attributes/@tier30",
+            "fieldPath": "/attributes/@tier30",
+            "rank": "zw"
+          },
+          "/attributes/@tier29": {
+            "id": "/attributes/@tier29",
+            "fieldPath": "/attributes/@tier29",
+            "rank": "zy"
+          },
+          "/attributes/@tier28": {
+            "id": "/attributes/@tier28",
+            "fieldPath": "/attributes/@tier28",
+            "rank": "zz"
+          },
+          "/attributes/@tier27": {
+            "id": "/attributes/@tier27",
+            "fieldPath": "/attributes/@tier27",
+            "rank": "zzV"
+          },
+          "/attributes/@tier26": {
+            "id": "/attributes/@tier26",
+            "fieldPath": "/attributes/@tier26",
+            "rank": "zzk"
+          },
+          "/attributes/@tier25": {
+            "id": "/attributes/@tier25",
+            "fieldPath": "/attributes/@tier25",
+            "rank": "zzs"
+          },
+          "/attributes/@bestv": {
+            "id": "/attributes/@bestv",
+            "fieldPath": "/attributes/@bestv",
+            "rank": "zzw"
+          },
+          "/attributes/@worstv": {
+            "id": "/attributes/@worstv",
+            "fieldPath": "/attributes/@worstv",
+            "rank": "zzy"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@tier34": {
+            "id": "/attributes/@tier34",
+            "fieldPath": "/attributes/@tier34",
+            "rank": "z"
+          },
+          "/attributes/@tier33": {
+            "id": "/attributes/@tier33",
+            "fieldPath": "/attributes/@tier33",
+            "rank": "zV"
+          },
+          "/attributes/@tier32": {
+            "id": "/attributes/@tier32",
+            "fieldPath": "/attributes/@tier32",
+            "rank": "zk"
+          },
+          "/attributes/@tier31": {
+            "id": "/attributes/@tier31",
+            "fieldPath": "/attributes/@tier31",
+            "rank": "zs"
+          },
+          "/attributes/@tier30": {
+            "id": "/attributes/@tier30",
+            "fieldPath": "/attributes/@tier30",
+            "rank": "zw"
+          },
+          "/attributes/@tier29": {
+            "id": "/attributes/@tier29",
+            "fieldPath": "/attributes/@tier29",
+            "rank": "zy"
+          },
+          "/attributes/@tier28": {
+            "id": "/attributes/@tier28",
+            "fieldPath": "/attributes/@tier28",
+            "rank": "zz"
+          },
+          "/attributes/@tier27": {
+            "id": "/attributes/@tier27",
+            "fieldPath": "/attributes/@tier27",
+            "rank": "zzV"
+          },
+          "/attributes/@tier26": {
+            "id": "/attributes/@tier26",
+            "fieldPath": "/attributes/@tier26",
+            "rank": "zzk"
+          },
+          "/attributes/@tier25": {
+            "id": "/attributes/@tier25",
+            "fieldPath": "/attributes/@tier25",
+            "rank": "zzs"
+          },
+          "/attributes/@bestv": {
+            "id": "/attributes/@bestv",
+            "fieldPath": "/attributes/@bestv",
+            "rank": "zzw"
+          },
+          "/attributes/@worstv": {
+            "id": "/attributes/@worstv",
+            "fieldPath": "/attributes/@worstv",
+            "rank": "zzy"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@tier34": {
+            "id": "/attributes/@tier34",
+            "fieldPath": "/attributes/@tier34",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@tier33": {
+            "id": "/attributes/@tier33",
+            "fieldPath": "/attributes/@tier33",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@tier32": {
+            "id": "/attributes/@tier32",
+            "fieldPath": "/attributes/@tier32",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@tier31": {
+            "id": "/attributes/@tier31",
+            "fieldPath": "/attributes/@tier31",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@tier30": {
+            "id": "/attributes/@tier30",
+            "fieldPath": "/attributes/@tier30",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@tier29": {
+            "id": "/attributes/@tier29",
+            "fieldPath": "/attributes/@tier29",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@tier28": {
+            "id": "/attributes/@tier28",
+            "fieldPath": "/attributes/@tier28",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@tier27": {
+            "id": "/attributes/@tier27",
+            "fieldPath": "/attributes/@tier27",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@tier26": {
+            "id": "/attributes/@tier26",
+            "fieldPath": "/attributes/@tier26",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@tier25": {
+            "id": "/attributes/@tier25",
+            "fieldPath": "/attributes/@tier25",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@bestv": {
+            "id": "/attributes/@bestv",
+            "fieldPath": "/attributes/@bestv",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@worstv": {
+            "id": "/attributes/@worstv",
+            "fieldPath": "/attributes/@worstv",
+            "rank": "zzy",
+            "hidden": false
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@tier34": {
+            "id": "/attributes/@tier34",
+            "fieldPath": "/attributes/@tier34",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@tier33": {
+            "id": "/attributes/@tier33",
+            "fieldPath": "/attributes/@tier33",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@tier32": {
+            "id": "/attributes/@tier32",
+            "fieldPath": "/attributes/@tier32",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@tier31": {
+            "id": "/attributes/@tier31",
+            "fieldPath": "/attributes/@tier31",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@tier30": {
+            "id": "/attributes/@tier30",
+            "fieldPath": "/attributes/@tier30",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@tier29": {
+            "id": "/attributes/@tier29",
+            "fieldPath": "/attributes/@tier29",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@tier28": {
+            "id": "/attributes/@tier28",
+            "fieldPath": "/attributes/@tier28",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@tier27": {
+            "id": "/attributes/@tier27",
+            "fieldPath": "/attributes/@tier27",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@tier26": {
+            "id": "/attributes/@tier26",
+            "fieldPath": "/attributes/@tier26",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "/attributes/@tier25": {
+            "id": "/attributes/@tier25",
+            "fieldPath": "/attributes/@tier25",
+            "rank": "zzs",
+            "hidden": false
+          },
+          "/attributes/@bestv": {
+            "id": "/attributes/@bestv",
+            "fieldPath": "/attributes/@bestv",
+            "rank": "zzw",
+            "hidden": false
+          },
+          "/attributes/@worstv": {
+            "id": "/attributes/@worstv",
+            "fieldPath": "/attributes/@worstv",
+            "rank": "zzy",
+            "hidden": false
+          }
+        }
+      }
+    },
+    "fields": {
+      "@tier31": {
+        "type": "Select",
+        "displayName": "v31 (12/22)",
+        "options": {
+          "S": {
+            "id": "S",
+            "name": "S",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "A": {
+            "id": "A",
+            "name": "A",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "B": {
+            "id": "B",
+            "name": "B",
+            "color": "#3b82f6",
+            "rank": "2"
+          },
+          "C": {
+            "id": "C",
+            "name": "C",
+            "color": "#8b5cf6",
+            "rank": "3"
+          },
+          "D": {
+            "id": "D",
+            "name": "D",
+            "color": "#f97316",
+            "rank": "4"
+          },
+          "F": {
+            "id": "F",
+            "name": "F",
+            "color": "#ef4444",
+            "rank": "5"
+          }
+        }
+      },
+      "@tier32": {
+        "type": "Select",
+        "displayName": "v32 (03/23)",
+        "options": {
+          "S": {
+            "id": "S",
+            "name": "S",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "A": {
+            "id": "A",
+            "name": "A",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "B": {
+            "id": "B",
+            "name": "B",
+            "color": "#3b82f6",
+            "rank": "2"
+          },
+          "C": {
+            "id": "C",
+            "name": "C",
+            "color": "#8b5cf6",
+            "rank": "3"
+          },
+          "D": {
+            "id": "D",
+            "name": "D",
+            "color": "#f97316",
+            "rank": "4"
+          },
+          "F": {
+            "id": "F",
+            "name": "F",
+            "color": "#ef4444",
+            "rank": "5"
+          }
+        }
+      },
+      "@tier33": {
+        "type": "Select",
+        "displayName": "v33 (05/23)",
+        "options": {
+          "S": {
+            "id": "S",
+            "name": "S",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "A": {
+            "id": "A",
+            "name": "A",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "B": {
+            "id": "B",
+            "name": "B",
+            "color": "#3b82f6",
+            "rank": "2"
+          },
+          "C": {
+            "id": "C",
+            "name": "C",
+            "color": "#8b5cf6",
+            "rank": "3"
+          },
+          "D": {
+            "id": "D",
+            "name": "D",
+            "color": "#f97316",
+            "rank": "4"
+          },
+          "F": {
+            "id": "F",
+            "name": "F",
+            "color": "#ef4444",
+            "rank": "5"
+          }
+        }
+      },
+      "@tier34": {
+        "type": "Select",
+        "displayName": "v34 (07/23)",
+        "options": {
+          "S": {
+            "id": "S",
+            "name": "S",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "A": {
+            "id": "A",
+            "name": "A",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "B": {
+            "id": "B",
+            "name": "B",
+            "color": "#3b82f6",
+            "rank": "2"
+          },
+          "C": {
+            "id": "C",
+            "name": "C",
+            "color": "#8b5cf6",
+            "rank": "3"
+          },
+          "D": {
+            "id": "D",
+            "name": "D",
+            "color": "#f97316",
+            "rank": "4"
+          },
+          "F": {
+            "id": "F",
+            "name": "F",
+            "color": "#ef4444",
+            "rank": "5"
+          }
+        }
+      },
+      "@tier25": {
+        "type": "Select",
+        "displayName": "v25 (01/22)",
+        "options": {
+          "S": {
+            "id": "S",
+            "name": "S",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "A": {
+            "id": "A",
+            "name": "A",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "B": {
+            "id": "B",
+            "name": "B",
+            "color": "#3b82f6",
+            "rank": "2"
+          },
+          "C": {
+            "id": "C",
+            "name": "C",
+            "color": "#8b5cf6",
+            "rank": "3"
+          },
+          "D": {
+            "id": "D",
+            "name": "D",
+            "color": "#f97316",
+            "rank": "4"
+          },
+          "F": {
+            "id": "F",
+            "name": "F",
+            "color": "#ef4444",
+            "rank": "5"
+          }
+        }
+      },
+      "@tier26": {
+        "type": "Select",
+        "displayName": "v26 (03/22)",
+        "options": {
+          "S": {
+            "id": "S",
+            "name": "S",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "A": {
+            "id": "A",
+            "name": "A",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "B": {
+            "id": "B",
+            "name": "B",
+            "color": "#3b82f6",
+            "rank": "2"
+          },
+          "C": {
+            "id": "C",
+            "name": "C",
+            "color": "#8b5cf6",
+            "rank": "3"
+          },
+          "D": {
+            "id": "D",
+            "name": "D",
+            "color": "#f97316",
+            "rank": "4"
+          },
+          "F": {
+            "id": "F",
+            "name": "F",
+            "color": "#ef4444",
+            "rank": "5"
+          }
+        }
+      },
+      "@tier27": {
+        "type": "Select",
+        "displayName": "v27 (05/22)",
+        "options": {
+          "S": {
+            "id": "S",
+            "name": "S",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "A": {
+            "id": "A",
+            "name": "A",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "B": {
+            "id": "B",
+            "name": "B",
+            "color": "#3b82f6",
+            "rank": "2"
+          },
+          "C": {
+            "id": "C",
+            "name": "C",
+            "color": "#8b5cf6",
+            "rank": "3"
+          },
+          "D": {
+            "id": "D",
+            "name": "D",
+            "color": "#f97316",
+            "rank": "4"
+          },
+          "F": {
+            "id": "F",
+            "name": "F",
+            "color": "#ef4444",
+            "rank": "5"
+          }
+        }
+      },
+      "@tier28": {
+        "type": "Select",
+        "displayName": "v28 (07/22)",
+        "options": {
+          "S": {
+            "id": "S",
+            "name": "S",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "A": {
+            "id": "A",
+            "name": "A",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "B": {
+            "id": "B",
+            "name": "B",
+            "color": "#3b82f6",
+            "rank": "2"
+          },
+          "C": {
+            "id": "C",
+            "name": "C",
+            "color": "#8b5cf6",
+            "rank": "3"
+          },
+          "D": {
+            "id": "D",
+            "name": "D",
+            "color": "#f97316",
+            "rank": "4"
+          },
+          "F": {
+            "id": "F",
+            "name": "F",
+            "color": "#ef4444",
+            "rank": "5"
+          }
+        }
+      },
+      "@tier29": {
+        "type": "Select",
+        "displayName": "v29 (09/22)",
+        "options": {
+          "S": {
+            "id": "S",
+            "name": "S",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "A": {
+            "id": "A",
+            "name": "A",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "B": {
+            "id": "B",
+            "name": "B",
+            "color": "#3b82f6",
+            "rank": "2"
+          },
+          "C": {
+            "id": "C",
+            "name": "C",
+            "color": "#8b5cf6",
+            "rank": "3"
+          },
+          "D": {
+            "id": "D",
+            "name": "D",
+            "color": "#f97316",
+            "rank": "4"
+          },
+          "F": {
+            "id": "F",
+            "name": "F",
+            "color": "#ef4444",
+            "rank": "5"
+          }
+        }
+      },
+      "@bestv": {
+        "type": "string",
+        "displayName": "Best Version"
+      },
+      "@worstv": {
+        "type": "string",
+        "displayName": "Worst Version"
+      },
+      "@tier30": {
+        "type": "Select",
+        "displayName": "v30 (11/22)",
+        "options": {
+          "S": {
+            "id": "S",
+            "name": "S",
+            "color": "#f59e0b",
+            "rank": "0"
+          },
+          "A": {
+            "id": "A",
+            "name": "A",
+            "color": "#10b981",
+            "rank": "1"
+          },
+          "B": {
+            "id": "B",
+            "name": "B",
+            "color": "#3b82f6",
+            "rank": "2"
+          },
+          "C": {
+            "id": "C",
+            "name": "C",
+            "color": "#8b5cf6",
+            "rank": "3"
+          },
+          "D": {
+            "id": "D",
+            "name": "D",
+            "color": "#f97316",
+            "rank": "4"
+          },
+          "F": {
+            "id": "F",
+            "name": "F",
+            "color": "#ef4444",
+            "rank": "5"
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "📄"
+    }
+  }
+}
